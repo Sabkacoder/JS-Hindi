@@ -31,3 +31,17 @@ const balance = 1000
 
 // if (balance > 500) console.log("test"), console.log("test2");
 
+const userLoggedIn = true
+const debitcard = true
+const loggedInfromgoogle = false
+const loggedInfromemail = true
+
+if (userLoggedIn && debitcard) {
+    console.log("Allow to buy courses");
+    
+}
+
+if (loggedInfromemail || loggedInfromgoogle) {
+    console.log("User logged in");
+    
+}
